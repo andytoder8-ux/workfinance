@@ -1,0 +1,5 @@
+{
+  "name": "WorkFinance",
+  "description": "A web application to track work hours, efficiency, and financial progress.",
+  "requestFramePermissions": []
+}
